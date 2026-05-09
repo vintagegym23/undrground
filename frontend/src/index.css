@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: #030303;
+  --color-surface: #0f0f0f;
+  --color-surface-container-low: #141414;
+  --color-primary: #f5f5f5;
+  --color-on-primary: #000000;
+  --color-secondary: #999999;
+  --color-secondary-container: #1f1f1f;
+  --color-outline-variant: #333333;
+  --color-accent: #7b2cbf;
+  --color-on-accent: #ffffff;
+  
+  --spacing-xl: 80px;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.editorial-shadow {
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.form-input-editorial {
+  border: 1px solid var(--color-outline-variant);
+  background: var(--color-surface-container-low);
+  border-radius: 12px;
+  padding: 16px 20px;
+  width: 100%;
+  color: var(--color-primary);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input-editorial:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(123, 44, 191, 0.2);
+}
+
+.label-sm {
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.dashboard-shell {
+  background:
+    radial-gradient(circle at top left, rgba(123, 44, 191, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(249, 115, 22, 0.12), transparent 28%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 22%),
+    var(--color-background);
+}
+
+.dashboard-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 10, 10, 0.82);
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+button, a {
+  cursor: pointer;
+}
